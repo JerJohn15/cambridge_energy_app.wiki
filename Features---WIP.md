@@ -30,6 +30,7 @@ Your stats
 Other ideas
 * Incentivize people to sign up by getting them to enter energy use first, show them how they stack up, then sign up to get more
 * Tips for reducing energy consumption via habits, hardware store deals, etc
+* Choose/recommend a buddy or join a team
 
 ## Technologies
 
