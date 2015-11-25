@@ -44,7 +44,7 @@ Other ideas
 
 ## Potential Data Sources
 
-* the thing on devpost ([dropbox link](https://www.dropbox.com/sh/iqjv3dobm8rqg1f/AACsNGiGjbSIHokFV_bxvbEna?dl=0))
+* [Devpost dataset](https://www.dropbox.com/sh/iqjv3dobm8rqg1f/AACsNGiGjbSIHokFV_bxvbEna?dl=0) (the devpost itself is [here](http://hackwinter2015.devpost.com/forum_topics/5392-project-pitch-apartment-building-energy-savings))
 * [assessors’ building data](https://www.dropbox.com/sh/iqjv3dobm8rqg1f/AACsNGiGjbSIHokFV_bxvbEna?dl=0)
 * [Building Performance Database](https://bpd.lbl.gov/) from Berkeley Lab
 * [Cambridge Open Data](https://data.cambridgema.gov/)
