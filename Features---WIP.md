@@ -1,0 +1,38 @@
+## User facing features
+
+Login/Sign-up Account (use devise and one of the authz libraries)
+
+Deleting Account - possibly in a later version
+
+Personal profile page:
+* Address
+* Metered utilities
+
+Current score page:
+* “This is your score”
+* Contains links to daily and monthly
+
+Daily data entry page
+* How is the temperature in your apartment/house on a scale of 1-5?
+
+Monthly data entry page
+* kWh from electric bill
+* therms from gas bill
+
+Your stats
+* Activity for the last 30 days
+
+Other ideas
+* Incentivize people to sign up by getting them to enter energy use first, show them how they stack up, then sign up to get more
+
+## Technologies
+
+* Rails (4.2.5)
+* Ruby (2.2.3)
+* Postgres
+* Foundation
+
+## Data Sources
+
+* the thing on devpost
+* assessors’ building data
