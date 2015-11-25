@@ -42,7 +42,9 @@ Other ideas
 * Postgres
 * Foundation
 
-## Data Sources
+## Potential Data Sources
 
-* the thing on devpost
-* assessors’ building data
+* the thing on devpost ([dropbox link](https://www.dropbox.com/sh/iqjv3dobm8rqg1f/AACsNGiGjbSIHokFV_bxvbEna?dl=0))
+* [assessors’ building data](https://www.dropbox.com/sh/iqjv3dobm8rqg1f/AACsNGiGjbSIHokFV_bxvbEna?dl=0)
+* [Building Performance Database](https://bpd.lbl.gov/) from Berkeley Lab
+* [Cambridge Open Data](https://data.cambridgema.gov/)
