@@ -1,3 +1,8 @@
+## white board
+
+![unnamed](https://cloud.githubusercontent.com/assets/2357755/11386732/405e5554-92f2-11e5-80b3-2f1a9f8f40be.jpg)
+
+
 ## User facing features
 
 Login/Sign-up Account (use devise and one of the authz libraries)
